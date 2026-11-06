@@ -30,6 +30,7 @@ struct Strings {
   const char* wind;
   const char* sun;
   const char* more;       // %d = extra findings
+  const char* notSetUp;   // hub push not configured
 };
 
 const Strings& T();

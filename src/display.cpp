@@ -257,7 +257,7 @@ static void drawChecks() {
   }
   long pushAge = ageS(st.pushAt);
   String hub = ageLabel(pushAge);
-  if (st.pushCode == -100) hub = cfg.locale == "es" ? "sin configurar" : "not set up";
+  if (st.pushCode == -100) hub = T().notSetUp;
   else if (st.pushCode > 0 && st.pushCode != 200) hub = "HTTP " + String(st.pushCode) + " (" + hub + ")";
   else if (st.pushCode < 0) hub = "error " + String(st.pushCode) + " (" + hub + ")";
   rows.push_back({"Hub", pushAge >= 0 && pushAge < staleS ? C_OK : C_BAD, hub});

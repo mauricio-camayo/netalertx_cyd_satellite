@@ -7,6 +7,7 @@ static const Strings EN = {
     "Join the WiFi network \"%s\" and open http://192.168.4.1/ to set this satellite up.",
     "Saved. Restarting...", "Rebooting...", "Scanning and refreshing (about 20 s)...", "(unchanged)",
     "Reboot the satellite?", "Updated %s ago", "never", "Feels", "Hum.", "Rain", "Wind", "Sun", "+%d more",
+    "not set up",
 };
 
 static const Strings ES = {
@@ -15,7 +16,7 @@ static const Strings ES = {
     "Conectate a la red WiFi \"%s\" y abr\xc3\xad http://192.168.4.1/ para configurar este sat\xc3\xa9lite.",
     "Guardado. Reiniciando...", "Reiniciando...", "Escaneando y actualizando (unos 20 s)...", "(sin cambios)",
     "\xc2\xbfReiniciar el sat\xc3\xa9lite?", "Actualizado hace %s", "nunca", "Sens.", "Hum.", "Lluvia",
-    "Viento", "Sol", "+%d m\xc3\xa1s",
+    "Viento", "Sol", "+%d m\xc3\xa1s", "sin configurar",
 };
 
 static bool es() { return cfg.locale == "es"; }
