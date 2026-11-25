@@ -260,7 +260,7 @@ static void drawChecks() {
   if (st.pushCode == -100) hub = T().notSetUp;
   else if (st.pushCode > 0 && st.pushCode != 200) hub = "HTTP " + String(st.pushCode) + " (" + hub + ")";
   else if (st.pushCode < 0) hub = "error " + String(st.pushCode) + " (" + hub + ")";
-  rows.push_back({"Hub", pushAge >= 0 && pushAge < staleS ? C_OK : C_BAD, hub});
+  rows.push_back({"Sync", pushAge >= 0 && pushAge < staleS ? C_OK : C_BAD, hub});
   long scanAge = ageS(st.scanAt);
   if (!st.detections.empty()) {
     String d = detectionText(st.detections[0]);

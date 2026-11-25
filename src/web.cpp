@@ -90,7 +90,7 @@ static void sendStatusJson() {
     else addRow(rows, "Kuma", "ok", String(st.kumaUp) + "/" + String(st.kumaTotal));
   }
   long pushAge = ageS(st.pushAt);
-  addRow(rows, "Hub", pushAge >= 0 && pushAge < staleS ? "ok" : "bad",
+  addRow(rows, "Sync", pushAge >= 0 && pushAge < staleS ? "ok" : "bad",
          ageLabel(pushAge) + (st.pushCode && st.pushCode != 200 ? " (HTTP " + String(st.pushCode) + ")" : ""));
   long scanAge = ageS(st.scanAt);
   addRow(rows, "Canary", st.detections.empty() ? (scanAge >= 0 && scanAge < staleS ? "ok" : "warn") : "bad",
