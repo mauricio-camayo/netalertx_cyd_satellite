@@ -33,6 +33,7 @@ TFT settings.
 
 ## Build and flash
 
+There are no prebuilt `.bin` releases: build the firmware yourself with
 [PlatformIO](https://platformio.org/):
 
 ```bash
